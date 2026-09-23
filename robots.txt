@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://95ki.cn/sitemap.xml
